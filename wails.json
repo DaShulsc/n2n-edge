@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "N2N 边缘节点",
+  "outputfilename": "N2N边缘节点",
+  "frontend:install": "npm install --legacy-peer-deps",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "M_DaShu",
+    "email": ""
+  },
+  "info": {
+    "companyName": "M_DaShu",
+    "productName": "N2N 边缘节点",
+    "productVersion": "2.2.0",
+    "copyright": "Copyright © 2026 M_DaShu",
+    "comments": "N2N v3.1.1 / n2n6 双核虚拟局域网联机客户端"
+  }
+}
